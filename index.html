@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aplikasi peminjam buku</title>
+    <link rel="stylesheet" href="css/base/variabel.css">
+    <link rel="stylesheet" href="css/components/design.css">
+    <link rel="stylesheet" href="css/components/layout.css">
+    <link rel="stylesheet" href="css/components/card.css">
+    <link rel="stylesheet" href="css/components/animasi.css">
+    <link rel="stylesheet" href="css/components/popup.css">
+    <link rel="stylesheet" href="css/components/layout-popup.css">
+</head>
+<body>
+    <header>
+        <h1>Selamat datang di Aplikasi peminjam buku</h1>
+        <p class="describe-header">
+            anda bisa meminjam buku apa saja yang tersedia di sini. dengan kecepatan instan secepat kilat.
+        </p>
+
+        <nav>
+            <ul>
+                <li><button class="menu" id="lihat-buku">Lihat buku</button></li>
+                <li><button class="menu" id="dalam-pinjaman">Dalam peminjaman</button></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+    </main>
+
+
+    <div class="layer pinjam close">
+        <div class="popup-pinjam">
+            <div class="data-buku">
+                <img src="asset/sendiri.png" alt="" srcset="" class="cover-buku">
+                <div class="data">
+                    <p class="judul">Judul : </p>
+                    <p class="penulis">Penulis : </p>
+                    <p class="terbit">Terbit : </p>
+                    <p class="jenis-buku-pinjaman">Jenis : </p>
+                </div>
+                <p class="keterangan">Mau minjam buku ini ?</p>
+            </div>
+
+            <div class="formulir">
+                <p class="judul-form">Formulir</p>
+                <label class="data-form">
+                    Nama
+                    <input type="text" name="nama" id="inp-nama" placeholder="zeen poe" class="inp-form">
+                </label>
+                <label class="data-form">
+                    Kelas
+                    <input type="text" name="nomor-induk-siswa" id="kelas" placeholder="X PPLG 1" class="inp-form">
+                </label>
+                <label class="data-form">
+                    NIS
+                    <input type="text" name="nomor-induk-siswa" id="nis" placeholder="19197" class="inp-form">
+                </label>
+                <button type="submit" class="btn-pengajuan-pinjaman">Ajukan</button>
+            </div>
+        </div>
+
+        <div class="alert-fm-peminjaman">
+            <p class="pesan-peringatan"></p>
+        </div>
+    </div>
+
+    <div class="popup-sukses-meminjam">
+        <p class="centang">✔️</p>
+        <p class="detail">Sukses meminjam</p>
+    </div>
+
+    <script type="module" src="javascript/main.js"></script>
+</body>
+</html>

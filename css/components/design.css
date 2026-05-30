@@ -1,0 +1,64 @@
+@import url('./base/variabel.css');
+@import url('./animasi.css');
+
+*{
+    padding:  0;
+    margin: 0;
+    color: var(--text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+body{
+    background-color: var(--background);
+}
+body.pause{
+    overflow: hidden;
+}
+
+header{
+    height: 60vh;
+    box-sizing: border-box;
+    background: var(--surface);
+}
+h1{
+    padding: 35px 0 0 0;
+    animation: intro 0.5s ease-out;
+}
+.describe-header, h1{
+    text-align: center;
+}
+nav{
+    padding: 15px 15px 0 15px;
+    border-top: 1.5px solid var(--border);
+    border-bottom: 1.5px solid var(--border);
+    background: var(--surface);
+}
+ul{
+    list-style: none;
+}
+li{
+    margin-left: 0;
+}
+button.menu{
+    padding: 9px;
+    cursor: pointer;
+    background: var(--surface);
+    border-top: var(--size-border) solid var(--border);
+    border-right: var(--size-border) solid var(--border);
+    border-bottom: 0;
+    border-left: var(--size-border) solid var(--border);
+    background: var(--primary);
+    font-size: 0.9rem;
+    transition: all 0.1s ease-in;
+}
+button.menu:hover{
+    background: var(--surface-hover);
+}
+button.menu.active{
+    background: var(--surface);
+    border-color: var(--primary);
+}
+/* button.menu.active:hover{
+    background: var(--surface-hover);
+} */

@@ -1,0 +1,14 @@
+:root{
+    --background : #121212;
+    --surface: #1e1e1e;
+    --surface-hover: #2a2a2a;
+    --primary: #4f8cff;
+    --text: #eaeaea;
+    --border: #333333;
+    --size-border: 1.5px;
+    --size-icon-book: 128px;
+    --bg-alert-yellow: rgb(226, 206, 22);
+    --border-alert-yellow: rgb(236, 214, 17);
+    --bg-sukses: #20eb0e;
+    --border-sukses: #31b425;
+}

@@ -1,0 +1,40 @@
+
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+nav{
+    display: flex;
+    justify-content: center;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+main{
+    padding: 8% 10%;
+}
+
+/* layout book */
+.rak-buku{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+/* layout card */
+.card{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+.opsi{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}

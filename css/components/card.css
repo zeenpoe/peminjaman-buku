@@ -1,0 +1,63 @@
+@import url('../base/variabel.css');
+
+.card{
+    background: var(--surface);
+    width: 290px;
+    padding: 7px 12.5px;
+    border: 1.5px solid var(--border);
+    border-radius: 0 5% 5% 0;
+    transition: all 0.2s ease-in-out;
+    box-sizing: border-box;
+    position: relative;
+}
+.card::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    background: var(--primary);
+    width: 3px;
+    left: 0;
+}
+.card:hover{
+    background: var(--surface-hover);
+}
+.icon-book{
+    width: var(--size-icon-book);
+    height: var(--size-icon-book);
+    image-rendering: pixelated;
+    cursor: pointer;
+}
+.btn-card{
+    background: var(--primary);
+    padding: 7px;
+    border: 1.5px solid var(--border);
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+.btn-card:hover{
+    background: var(--surface);
+    border-color: var(--primary);
+}
+.cta{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.jenis{
+    text-align: center;
+    font-style: italic;
+    position: relative;
+    background: var(--surface-hover);
+}
+.card:hover .jenis{
+    background: var(--surface);
+}
+.jenis::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 3px;
+    left: 0;
+    background: var(--primary);
+}
